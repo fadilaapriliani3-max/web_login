@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio | Nama Anda</title>
+  <link rel="stylesheet" href="style.css">
+  <script>if (!sessionStorage.getItem('login')) location.replace('index.html');</script>
+</head>
+<body>
+  <header>
+    <strong>Nama Anda</strong>
+    <button id="tombolMenu" class="menu-btn" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="#tentang">Tentang</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#kontak">Kontak</a>
+      <button id="logout">Keluar</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>fadilla apriliani</h1>
+      <p class="peran">Mahasiswa Teknik Informatika, STMIK Bina Mulia</p>
+      <p>Saya belajar membangun website yang rapi, cepat, dan nyaman dipakai di ponsel.</p>
+      <a class="tombol" href="#kontak">Hubungi saya</a>
+    </div>
+    <img src="foto.jpeg" alt="foto.jpeg">
+  </section>
+
+  <main>
+    <section id="tentang">
+      <h2>Tentang saya</h2>
+      <p> palu, semester 7, olahraga, ingin menjadi dokter gigi.</p>
+    </section>
+    <section id="keahlian">
+      <h2>Keahlian</h2>
+      <ul class="chip"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git &amp; GitHub</li></ul>
+    </section>
+    <section id="pengalaman">
+      <h2>Pengalaman dan pendidikan</h2>
+      <article><h3>S1 Teknik Informatika</h3><p>STMIK Bina Mulia, 2023 – sekarang</p></article>
+      <article><h3>Organisasi himpunan</h3><p>stmik bina mulia, 2023, anggota.</p></article>
+    </section>
+    <section id="proyek">
+      <h2>Proyek</h2>
+      <div class="grid">
+        <article><h3>Website portofolio</h3><p>HTML, CSS, JavaScript, dengan halaman login.</p></article>
+        <article><h3>Proyek kedua</h3><p>pernah membuat website.</p></article>
+        <article><h3>Proyek ketiga</h3><p>menyelesaikan tugas tugas kampus.</p></article>
+      </div>
+    </section>
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <p>Email: <a href="mailto:dilafdla@gmail.com">dilafdla@gmail.com</a></p>
+      <p>kontak: <a href="tel:08234567654">08234567654</a></p>
+    </section>
+  </main>
+  <footer>© 2026 Nama Anda</footer>
+  <script src="script.js"></script>
+</body>
+</html>
