@@ -1,0 +1,42 @@
+:root { --gelap:#10243e; --biru:#1769aa; --kuning:#ffc857; --latar:#f5f8fb; --teks:#1c2733; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font: 16px/1.6 "Trebuchet MS", sans-serif; background: var(--latar); color: var(--teks); }
+a { color: var(--biru); }
+.tombol { display: inline-block; background: var(--kuning); color: var(--gelap); border: 0; border-radius: 8px; padding: 12px 20px; font: bold 1rem inherit; font-family: inherit; text-decoration: none; cursor: pointer; }
+
+/* Login */
+.halaman-login { min-height: 100vh; display: grid; place-items: center; padding: 20px; background: var(--gelap); }
+.kotak { width: 100%; max-width: 360px; background: #fff; padding: 28px; border-radius: 14px; display: grid; gap: 10px; }
+.kotak input { padding: 12px; border: 1px solid #aab; border-radius: 8px; font-size: 1rem; }
+.pesan { color: #b3261e; }
+
+/* Tampilan dasar = ponsel (mobile first) */
+header { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 12px 20px; background: var(--gelap); color: #fff; }
+nav { display: none; width: 100%; }
+nav.buka { display: grid; }
+nav a, nav button, .menu-btn { color: #fff; background: none; border: 0; padding: 10px 0; font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.hero { display: grid; gap: 24px; padding: 40px 20px; background: var(--gelap); color: #fff; }
+.hero h1 { font-size: 2.3rem; line-height: 1.15; }
+.peran { color: var(--kuning); margin: 8px 0; }
+.hero .tombol { margin-top: 16px; }
+.hero img { width: 100%; max-width: 320px; aspect-ratio: 4/5; object-fit: cover; border-radius: 160px 160px 12px 12px; justify-self: center; background: var(--biru); }
+main { max-width: 960px; margin: auto; padding: 0 20px; }
+main section { padding: 40px 0; border-bottom: 1px solid #d5dee8; scroll-margin-top: 60px; }
+h2 { margin-bottom: 12px; color: var(--gelap); }
+.chip { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+.chip li { background: #dcebf7; padding: 6px 14px; border-radius: 20px; }
+.grid { display: grid; gap: 16px; }
+.grid article { background: #fff; padding: 18px; border-radius: 10px; border-top: 4px solid var(--biru); }
+#pengalaman article { margin-bottom: 12px; }
+footer { text-align: center; padding: 24px; }
+
+/* Tablet dan laptop */
+@media (min-width: 768px) {
+  .menu-btn { display: none; }
+  nav { display: flex; gap: 22px; width: auto; }
+  nav.buka { display: flex; }
+  .hero { grid-template-columns: 1.4fr 1fr; align-items: center; padding: 70px max(20px, calc((100% - 960px) / 2)); }
+  .hero h1 { font-size: 3.5rem; }
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
